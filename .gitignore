@@ -1,0 +1,48 @@
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.envrc
+.netrc
+.npmrc
+.pypirc
+.aws/
+.azure/
+.kube/
+kubeconfig
+kubeconfig.*
+*kubeconfig.yaml
+*kubeconfig.yml
+secrets/
+credentials/
+secrets.yaml
+secrets.yml
+secrets.json
+credentials.json
+service-account-key.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Terraform state and local variable values
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+
+# Portfolio write-ups, even when Git globally ignores Markdown
+!README.md
+!**/results/*.md
+
+# Raw experiment output and local exports
+*.log
+evidence/
+raw-results/
+**/results/raw/
